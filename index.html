@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<!-- Hi, My name is Karandeep Singh and 
+this is my Demo project which checks strength of a password. -->
+
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Password Strength Checker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>🔐 Password Strength Checker</h1>
+    <p class="subtitle">Check how strong your password is</p>
+
+    <div class="input-group">
+      <input type="password" id="passwordInput" placeholder="Enter your password..." />
+      <button onclick="toggleVisibility()" id="toggleBtn">👁 Show</button>
+    </div>
+
+    <div class="result-box" id="resultBox">
+      <p id="strengthText">Enter a password to check</p>
+      <div class="bar-container">
+        <div class="bar" id="bar"></div>
+      </div>
+      <ul id="feedbackList"></ul>
+    </div>
+
+    <div class="tips">
+      <h3>💡 Tips for a Strong Password</h3>
+      <ul>
+        <li>At least 8 characters long</li>
+        <li>Include uppercase and lowercase letters</li>
+        <li>Include at least one number</li>
+        <li>Include special characters (!@#$%)</li>
+        <li>Avoid using your name or birthday</li>
+      </ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
